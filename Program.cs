@@ -12,6 +12,18 @@
             //Classes are more suitable for large applications because they support inheritance,
             //polymorphism, and reference-based relationships, making code easier to organize, reuse, and maintain.
             #endregion
+            #region Question 2 
+            //a) Which class is the parent class? 
+            //Shipment
+            //b) Which class is the child class?
+            //ExpressShipment
+            //c) What members are inherited by ExpressShipment? 
+            // TrackingCode property.
+            //d) Why is inheritance better than duplicating the same code in multiple classes?
+            //Inheritance promotes code reusability, reduces code duplication,
+            //and makes the code easier to maintain and modify.
+            #endregion
+
         }
     }
 }
